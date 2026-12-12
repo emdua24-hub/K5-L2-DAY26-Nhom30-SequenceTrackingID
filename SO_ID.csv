@@ -15,3 +15,4 @@ gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
 14,Van,xe van ben trai xa (f4: x=37.9 y=3.5),0,4,1
 15,Pedestrian,nguoi di bo ben trai (f4: x=21.9 y=8.1),0,4,1
 16,Pedestrian,nguoi di bo ben trai ngoai cung (f4: x=21.9 y=8.7),0,4,1
+17,Car,xe con do ben trai (f9: x=31.9 y=6.4),8,9,2
