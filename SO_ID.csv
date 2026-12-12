@@ -18,3 +18,6 @@ gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
 17,Car,xe con do ben trai (f9: x=31.9 y=6.4),8,9,2
 18,Pedestrian,nguoi di bo rat xa ben phai (f15: x=50.1 y=-5.9),15,15,3
 19,Pedestrian,nguoi di bo rat xa ben phai (f15: x=50.3 y=-6.8),15,15,3
+20,Car,xe con ben trai xa vao khung tu f18 (f18: x=39.6 y=6.4),18,24,4
+21,Pedestrian,nguoi di bo ben trai xa vao khung tu f19 (f19: x=45.0 y=8.4),19,24,4
+22,Pedestrian,nguoi di bo ben trai xa vao khung tu f23 (f23: x=46.1 y=9.3),23,24,4
