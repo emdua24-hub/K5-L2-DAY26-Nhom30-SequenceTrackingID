@@ -12,3 +12,4 @@
 | 1 | Phạm Huỳnh → Đặng Thu Hương | 4–9 | Xe buýt (Truck) | Dài 5,28–5,96 m, nhóm chốt 12 m | Có: đổi dài thành 12 m, giữ nguyên mặt đuôi |
 | 1 | Phạm Huỳnh → Đặng Thu Hương | 9 | Car (SLK) ở (31,9; 6,4) | Thiếu khối; anh Việt và Huỳnh đều gán xe này (52 điểm trong khối) | Có: thêm khối |
 | 1 | Nhóm → Phạm Huỳnh | 17 | Car ở (39,7; 6,4) | Khối chỉ có 6 điểm LiDAR (< 10) | Có: đã xoá khối |
+| 2 | Đỗ Quang Tùng → Đặng Thu Hương | 4–9 | Toàn bộ 17 Track (`gid 1–17`) | Kiểm tra đối chiếu khúc `4–9` và frame gối `4`: 0 lỗi thiếu/trùng `gid`, 0 vỡ Track, 0 đổi lớp; khớp 100% 15 vật tại frame 4, nối đúng `gid 6` (f5–8) và cấp đúng `gid 17` (f8–9) | Đạt (không cần sửa) |
