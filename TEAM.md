@@ -12,8 +12,8 @@ Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nh�
 
 | STT | Họ tên | MSSV | Email | Khúc (frame) | Vai trò |
 | --: | ------ | ---- | ----- | ------------ | ------- |
-| 1 | Đỗ Quang Tùng | 2A202603108 | ... | 0–4 | Trưởng nhóm |
-| 2 | Đặng Thu Hương | 2A202603047 | ... | 4–9 | Giữ guideline |
+| 1 | Đỗ Quang Tùng | 2A202603108 | ... | 0–4 | Giữ guideline |
+| 2 | Đặng Thu Hương | 2A202603047 | ... | 4–9 | Trưởng nhóm |
 | 3 | Nguyễn Quốc Việt | 2A202603224 | ... | 9–15 | Giữ sổ ID |
 | 4 | Phạm Huỳnh | 2A202603135 | ... | 15–24 | QC (kiêm viết báo cáo & kiểm hướng/kích thước) |
 
@@ -30,13 +30,13 @@ Ví dụ: `report/team/20241234_NguyenVanAn.md`.
 ### Đỗ Quang Tùng - 2A202603108
 
 - **STT & khúc phụ trách:** 1, frame 0–4
-- **Vai trò & phần việc cụ thể:** Trưởng nhóm: điền `TEAM.md`, quản lý repo, chạy `tools/ghep.py` và `tools/kiem_tra.py`, push mốc `Phase 1`; cấp `gid` đầu tiên; kiểm chéo khúc của người 2.
+- **Vai trò & phần việc cụ thể:** Giữ guideline: ghi và chốt ca khó trong `QUYET_DINH.md`, chủ trì hiệu chỉnh frame 0 và 12; cấp `gid` đầu tiên; kiểm chéo khúc của người 2.
 - **Bằng chứng:** `nop_bai/p1/goc/1.json`, `nop_bai/p2/goc/1.json`.
 
 ### Đặng Thu Hương - 2A202603047
 
 - **STT & khúc phụ trách:** 2, frame 4–9
-- **Vai trò & phần việc cụ thể:** Giữ guideline: ghi và chốt ca khó trong `QUYET_DINH.md`, chủ trì hiệu chỉnh frame 0 và 12; kiểm chéo khúc của người 3.
+- **Vai trò & phần việc cụ thể:** Trưởng nhóm: điền `TEAM.md`, quản lý repo, chạy `tools/ghep.py` và `tools/kiem_tra.py`, push mốc `Phase 1`; kiểm chéo khúc của người 3.
 - **Bằng chứng:** `nop_bai/p1/goc/2.json`, `nop_bai/p2/goc/2.json`.
 
 ### Nguyễn Quốc Việt - 2A202603224
