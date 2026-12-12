@@ -12,10 +12,10 @@ Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nh�
 
 | STT | Họ tên | MSSV | Email | Khúc (frame) | Vai trò |
 | --: | ------ | ---- | ----- | ------------ | ------- |
-| 1 | Đỗ Quang Tùng | 2A202603108 | ... | 0–4 | Giữ guideline |
-| 2 | Đặng Thu Hương | 2A202603047 | ... | 4–9 | Trưởng nhóm |
-| 3 | Nguyễn Quốc Việt | 2A202603224 | ... | 9–15 | Giữ sổ ID |
-| 4 | Phạm Huỳnh | 2A202603135 | ... | 15–24 | QC (kiêm viết báo cáo & kiểm hướng/kích thước) |
+| 1 | Đỗ Quang Tùng | 2A202603108 | doquangtung19@gmail.com | 0–4 | Giữ guideline |
+| 2 | Đặng Thu Hương | 2A202603047 | emdua24@gmail.com | 4–9 | Trưởng nhóm |
+| 3 | Nguyễn Quốc Việt | 2A202603224 | vietnguyen10022001@gmail.com | 9–15 | Giữ sổ ID |
+| 4 | Phạm Huỳnh | 2A202603135 | - | 15–24 | QC (kiêm viết báo cáo & kiểm hướng/kích thước) |
 
 ## Cá nhân
 
